@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:resep_123230049/pages/login_page.dart';
+import 'package:resep_seafood/pages/login_page.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class RegisterPage extends StatefulWidget {

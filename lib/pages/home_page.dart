@@ -1,9 +1,9 @@
 import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
-import 'package:resep_123230049/pages/detail_page.dart';
-import 'package:resep_123230049/pages/favorite_page.dart';
-import 'package:resep_123230049/pages/login_page.dart';
+import 'package:resep_seafood/pages/detail_page.dart';
+import 'package:resep_seafood/pages/favorite_page.dart';
+import 'package:resep_seafood/pages/login_page.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 

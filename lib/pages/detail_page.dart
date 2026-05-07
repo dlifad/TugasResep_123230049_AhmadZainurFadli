@@ -2,7 +2,7 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:http/http.dart' as http;
 import 'package:hive/hive.dart';
-import 'package:resep_123230049/models/meal.dart';
+import 'package:resep_seafood/models/meal.dart';
 
 class DetailPage extends StatefulWidget {
   final String mealId;

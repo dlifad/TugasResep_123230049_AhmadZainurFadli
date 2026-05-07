@@ -1,17 +1,30 @@
-# resep_123230049
+> Nama : Ahmad Zainur Fadli<br>
+> NIM : 123230049<br>
+> Kelas : Praktikum Teknologi dan Pemrograman Mobile IF-E
 
-A new Flutter project.
+# Resep Seafood
 
-## Getting Started
+Aplikasi Flutter untuk mencari dan menyimpan resep makanan seafood favorit menggunakan API TheMealDB.
 
-This project is a starting point for a Flutter application.
+## Fitur
 
-A few resources to get you started if this is your first Flutter project:
+- Login dan Register sederhana
+- Menampilkan daftar resep seafood
+- Detail resep lengkap
+- Menyimpan resep favorit
+- Menghapus resep dari favorit
+- Penyimpanan lokal menggunakan Hive
+- Session login menggunakan SharedPreferences
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Teknologi
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+- Flutter
+- Dart
+- Hive
+- SharedPreferences
+- HTTP Request API
+
+## API
+
+Menggunakan API gratis dari:
+https://www.themealdb.com/

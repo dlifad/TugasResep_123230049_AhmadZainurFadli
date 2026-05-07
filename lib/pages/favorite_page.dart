@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:hive_flutter/hive_flutter.dart';
-import 'package:resep_123230049/models/meal.dart';
-import 'package:resep_123230049/pages/detail_page.dart';
+import 'package:resep_seafood/models/meal.dart';
+import 'package:resep_seafood/pages/detail_page.dart';
 
 
 class FavoritePage extends StatelessWidget {

@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:hive_flutter/hive_flutter.dart';
-import 'package:resep_123230049/models/meal.dart';
-import 'package:resep_123230049/pages/home_page.dart';
-import 'package:resep_123230049/pages/login_page.dart';
+import 'package:resep_seafood/models/meal.dart';
+import 'package:resep_seafood/pages/home_page.dart';
+import 'package:resep_seafood/pages/login_page.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 
